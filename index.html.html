@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy Policy for the Usinage Pro mobile application.">
+<title>Privacy Policy – Usinage Pro</title>
+<style>
+:root{color-scheme:light;--bg:#f4f6f8;--card:#fff;--text:#202733;--muted:#657181;--accent:#e87516;--border:#e2e7ec}
+*{box-sizing:border-box}
+body{margin:0;padding:28px 16px;background:var(--bg);color:var(--text);font:16px/1.65 Arial,Helvetica,sans-serif}
+main{max-width:850px;margin:0 auto;background:var(--card);padding:clamp(22px,5vw,48px);border-radius:16px;box-shadow:0 8px 30px rgba(20,30,45,.08)}
+header{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid var(--border);padding-bottom:18px;margin-bottom:24px}
+h1{font-size:clamp(26px,4vw,34px);margin:0;color:var(--text)}
+h2{font-size:20px;margin:26px 0 8px;color:var(--text)}
+p{margin:8px 0}
+.meta{color:var(--muted);font-size:14px}
+select{font:inherit;padding:10px 12px;border:1px solid #cbd3dc;border-radius:9px;background:#fff;color:#202733}
+a{color:#b95708}
+footer{margin-top:30px;padding-top:18px;border-top:1px solid var(--border);color:var(--muted);font-size:14px}
+[dir="rtl"]{text-align:right}
+[dir="rtl"] header{flex-direction:row-reverse}
+@media(max-width:520px){body{padding:12px}main{padding:20px;border-radius:12px}header{align-items:flex-start}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div>
+    <h1 id="title">Privacy Policy</h1>
+    <div class="meta" id="appname">Usinage Pro</div>
+    <div class="meta" id="updated">Last updated: December 12, 2026</div>
+  </div>
+  <label>
+    <span class="meta" id="language-label">Language</span><br>
+    <select id="language" aria-label="Choose language">
+      <option value="fr">Français</option>
+      <option value="en" selected>English</option>
+      <option value="es">Español</option>
+      <option value="pt">Português</option>
+      <option value="zh">中文</option>
+      <option value="ar">العربية</option>
+    </select>
+  </label>
+</header>
+<article id="policy"></article>
+<footer id="footer">© 2026 Usinage Pro. All rights reserved.</footer>
+</main>
+<script>
+const policies = {
+en: {
+title:"Privacy Policy", language:"Language", updated:"Last updated: December 12, 2026",
+intro:"This Privacy Policy explains how Usinage Pro handles information when you use our mobile application. We respect your privacy and aim to be transparent about the technologies used by the application.",
+sections:[
+["1. Information We Collect","Usinage Pro does not require users to create an account or provide personal information to use its mechanical calculation features. Calculations and technical values entered by users are processed within the application on their device."],
+["2. Local Storage","The application may store certain preferences, such as language settings, locally on your device using device storage. This information is not used by us to identify you."],
+["3. Advertising and Third-Party Services","This application uses Google AdMob to display advertisements. Google and its advertising partners may collect and process certain information, such as device identifiers and advertising-related data, in accordance with their own privacy policies and applicable settings. For more information, please consult the Google Privacy Policy and How Google uses information from apps that use its services."],
+["4. Data Sharing","We do not sell users' personal information. Advertising services may process information as described in their respective privacy policies."],
+["5. Data Security and Retention","Application preferences stored locally remain on your device and can generally be removed by clearing the application's data or uninstalling the application."],
+["6. Children's Privacy","Usinage Pro is a technical utility application and is not specifically designed for children. We do not knowingly collect personal information directly from children."],
+["7. Your Privacy Choices","Depending on your location, you may have rights and choices regarding the processing of your personal information. If consent or privacy choices are presented in the application, you can use the options provided there to manage your choices."],
+["8. Changes to This Policy","We may update this Privacy Policy when necessary. Any changes will be published on this page with an updated revision date."],
+["9. Contact","For questions about this Privacy Policy, please contact the application developer through the application's official distribution page."]
+],
+footer:"© 2026 Usinage Pro. All rights reserved."
+},
+fr: {
+title:"Politique de confidentialité", language:"Langue", updated:"Dernière mise à jour : 12 décembre 2026",
+intro:"Cette politique de confidentialité explique comment Usinage Pro traite les informations lorsque vous utilisez notre application mobile. Nous respectons votre vie privée et souhaitons être transparents sur les technologies utilisées par l'application.",
+sections:[
+["1. Informations collectées","Usinage Pro ne demande pas aux utilisateurs de créer un compte ni de fournir des informations personnelles pour utiliser ses fonctions de calcul mécanique. Les calculs et les valeurs techniques saisies par les utilisateurs sont traités dans l'application, sur leur appareil."],
+["2. Stockage local","L'application peut enregistrer certaines préférences, telles que la langue, localement sur votre appareil. Ces informations ne sont pas utilisées pour vous identifier."],
+["3. Publicité et services tiers","Cette application utilise Google AdMob pour afficher des publicités. Google et ses partenaires publicitaires peuvent collecter et traiter certaines informations, telles que les identifiants de l'appareil et les données liées à la publicité, conformément à leurs propres politiques de confidentialité et aux paramètres applicables. Pour en savoir plus, consultez la Politique de confidentialité de Google et la page expliquant comment Google utilise les informations provenant des applications qui utilisent ses services."],
+["4. Partage des données","Nous ne vendons pas les informations personnelles des utilisateurs. Les services publicitaires peuvent traiter des informations conformément à leurs propres politiques de confidentialité."],
+["5. Sécurité et conservation des données","Les préférences de l'application enregistrées localement restent sur votre appareil et peuvent généralement être supprimées en effaçant les données de l'application ou en désinstallant celle-ci."],
+["6. Confidentialité des enfants","Usinage Pro est une application utilitaire technique qui n'est pas spécialement conçue pour les enfants. Nous ne collectons pas sciemment directement des informations personnelles auprès d'enfants."],
+["7. Vos choix en matière de confidentialité","Selon votre lieu de résidence, vous pouvez disposer de droits et de choix concernant le traitement de vos informations personnelles. Si des options de consentement ou de confidentialité sont présentées dans l'application, vous pouvez les utiliser pour gérer vos choix."],
+["8. Modifications de cette politique","Nous pouvons mettre à jour cette politique lorsque cela est nécessaire. Toute modification sera publiée sur cette page avec une nouvelle date de mise à jour."],
+["9. Contact","Pour toute question concernant cette politique, veuillez contacter le développeur de l'application via la page officielle de distribution de l'application."]
+],
+footer:"© 2026 Usinage Pro. Tous droits réservés."
+},
+es: {
+title:"Política de privacidad", language:"Idioma", updated:"Última actualización: 12 de diciembre de 2026",
+intro:"Esta Política de privacidad explica cómo Usinage Pro trata la información cuando utiliza nuestra aplicación móvil. Respetamos su privacidad y queremos ser transparentes sobre las tecnologías utilizadas por la aplicación.",
+sections:[
+["1. Información que recopilamos","Usinage Pro no exige que los usuarios creen una cuenta ni proporcionen información personal para utilizar sus funciones de cálculo mecánico. Los cálculos y los valores técnicos introducidos por los usuarios se procesan dentro de la aplicación en su dispositivo."],
+["2. Almacenamiento local","La aplicación puede guardar determinadas preferencias, como el idioma, localmente en su dispositivo. No utilizamos esta información para identificarle."],
+["3. Publicidad y servicios de terceros","Esta aplicación utiliza Google AdMob para mostrar anuncios. Google y sus socios publicitarios pueden recopilar y tratar cierta información, como identificadores del dispositivo y datos relacionados con la publicidad, de acuerdo con sus propias políticas de privacidad y la configuración aplicable. Para obtener más información, consulte la Política de privacidad de Google y la información sobre cómo Google utiliza los datos de las aplicaciones que usan sus servicios."],
+["4. Compartición de datos","No vendemos la información personal de los usuarios. Los servicios publicitarios pueden tratar información según se describe en sus respectivas políticas de privacidad."],
+["5. Seguridad y conservación de los datos","Las preferencias guardadas localmente permanecen en su dispositivo y, por lo general, pueden eliminarse borrando los datos de la aplicación o desinstalándola."],
+["6. Privacidad de los menores","Usinage Pro es una aplicación técnica de utilidad y no está diseñada específicamente para niños. No recopilamos deliberadamente información personal directamente de menores."],
+["7. Sus opciones de privacidad","Según su ubicación, puede tener derechos y opciones relacionados con el tratamiento de su información personal. Si la aplicación presenta opciones de consentimiento o privacidad, puede utilizarlas para gestionar sus preferencias."],
+["8. Cambios en esta política","Podemos actualizar esta Política de privacidad cuando sea necesario. Los cambios se publicarán en esta página con una fecha de revisión actualizada."],
+["9. Contacto","Si tiene preguntas sobre esta política, póngase en contacto con el desarrollador a través de la página oficial de distribución de la aplicación."]
+],
+footer:"© 2026 Usinage Pro. Todos los derechos reservados."
+},
+pt: {
+title:"Política de Privacidade", language:"Idioma", updated:"Última atualização: 12 de dezembro de 2026",
+intro:"Esta Política de Privacidade explica como a Usinage Pro trata as informações quando utiliza a nossa aplicação móvel. Respeitamos a sua privacidade e procuramos ser transparentes sobre as tecnologias utilizadas pela aplicação.",
+sections:[
+["1. Informações que recolhemos","A Usinage Pro não exige que os utilizadores criem uma conta nem forneçam informações pessoais para utilizar as suas funcionalidades de cálculo mecânico. Os cálculos e os valores técnicos introduzidos pelos utilizadores são processados na aplicação, no respetivo dispositivo."],
+["2. Armazenamento local","A aplicação pode guardar determinadas preferências, como as definições de idioma, localmente no seu dispositivo. Estas informações não são utilizadas por nós para o identificar."],
+["3. Publicidade e serviços de terceiros","Esta aplicação utiliza o Google AdMob para apresentar anúncios. A Google e os seus parceiros publicitários podem recolher e tratar determinadas informações, como identificadores do dispositivo e dados relacionados com publicidade, de acordo com as respetivas políticas de privacidade e definições aplicáveis. Para mais informações, consulte a Política de Privacidade da Google e as informações sobre como a Google utiliza dados de aplicações que recorrem aos seus serviços."],
+["4. Partilha de dados","Não vendemos as informações pessoais dos utilizadores. Os serviços de publicidade podem tratar informações conforme descrito nas respetivas políticas de privacidade."],
+["5. Segurança e conservação dos dados","As preferências da aplicação guardadas localmente permanecem no seu dispositivo e, em geral, podem ser removidas ao limpar os dados da aplicação ou ao desinstalá-la."],
+["6. Privacidade das crianças","A Usinage Pro é uma aplicação utilitária técnica e não foi concebida especificamente para crianças. Não recolhemos conscientemente informações pessoais diretamente de crianças."],
+["7. As suas opções de privacidade","Dependendo da sua localização, poderá ter direitos e opções relativos ao tratamento das suas informações pessoais. Se forem apresentadas opções de consentimento ou privacidade na aplicação, poderá utilizá-las para gerir as suas escolhas."],
+["8. Alterações a esta política","Podemos atualizar esta Política de Privacidade quando necessário. Quaisquer alterações serão publicadas nesta página com uma data de revisão atualizada."],
+["9. Contacto","Se tiver dúvidas sobre esta Política de Privacidade, contacte o programador através da página oficial de distribuição da aplicação."]
+],
+footer:"© 2026 Usinage Pro. Todos os direitos reservados."
+},
+zh: {
+title:"隐私政策", language:"语言", updated:"最后更新：2026年12月12日",
+intro:"本隐私政策说明您使用 Usinage Pro 移动应用程序时，我们如何处理相关信息。我们尊重您的隐私，并致力于透明地说明本应用使用的技术。",
+sections:[
+["1. 我们收集的信息","使用 Usinage Pro 的机械计算功能无需创建账户或提供个人信息。用户输入的计算内容和技术数值均在其设备上的应用程序内处理。"],
+["2. 本地存储","应用程序可能会在您的设备本地保存某些偏好设置，例如语言设置。我们不会使用这些信息来识别您的身份。"],
+["3. 广告和第三方服务","本应用使用 Google AdMob 展示广告。Google 及其广告合作伙伴可能会根据各自的隐私政策和适用设置，收集和处理某些信息，例如设备标识符和广告相关数据。详情请参阅 Google 隐私政策，以及 Google 关于如何使用接入其服务的应用信息的说明。"],
+["4. 数据共享","我们不会出售用户的个人信息。广告服务可能会按照各自的隐私政策处理相关信息。"],
+["5. 数据安全与保留","保存在设备本地的应用偏好设置会留在您的设备上。通常，清除应用数据或卸载应用即可将其删除。"],
+["6. 儿童隐私","Usinage Pro 是一款技术工具类应用，并非专为儿童设计。我们不会故意直接收集儿童的个人信息。"],
+["7. 您的隐私选择","根据您所在的地区，您可能对个人信息的处理享有相关权利和选择。如果应用中提供了同意或隐私选项，您可以使用这些选项管理自己的选择。"],
+["8. 政策变更","我们可能会根据需要更新本隐私政策。任何变更都会发布在此页面，并更新修订日期。"],
+["9. 联系方式","如对本隐私政策有疑问，请通过应用程序的官方分发页面联系开发者。"]
+],
+footer:"© 2026 Usinage Pro。保留所有权利。"
+},
+ar: {
+title:"سياسة الخصوصية", language:"اللغة", updated:"آخر تحديث: 12 ديسمبر 2026",
+intro:"توضح سياسة الخصوصية هذه كيفية تعامل تطبيق Usinage Pro مع المعلومات عند استخدام تطبيقنا على الهاتف. نحن نحترم خصوصيتك ونسعى إلى توضيح التقنيات التي يستخدمها التطبيق بشفافية.",
+sections:[
+["1. المعلومات التي نجمعها","لا يطلب تطبيق Usinage Pro من المستخدمين إنشاء حساب أو تقديم معلومات شخصية لاستخدام وظائف الحسابات الميكانيكية. تتم معالجة الحسابات والقيم التقنية التي يدخلها المستخدم داخل التطبيق وعلى جهازه."],
+["2. التخزين المحلي","قد يحفظ التطبيق بعض التفضيلات، مثل إعدادات اللغة، محلياً على جهازك. ولا نستخدم هذه المعلومات للتعرّف على هويتك."],
+["3. الإعلانات وخدمات الجهات الخارجية","يستخدم هذا التطبيق Google AdMob لعرض الإعلانات. قد تجمع Google وشركاؤها الإعلانيون بعض المعلومات وتعالجها، مثل معرّفات الجهاز والبيانات المتعلقة بالإعلانات، وفقاً لسياسات الخصوصية الخاصة بهم والإعدادات المعمول بها. لمزيد من المعلومات، يُرجى الاطلاع على سياسة خصوصية Google وعلى شرح كيفية استخدام Google للمعلومات من التطبيقات التي تستخدم خدماتها."],
+["4. مشاركة البيانات","نحن لا نبيع المعلومات الشخصية للمستخدمين. وقد تعالج خدمات الإعلانات المعلومات كما هو موضح في سياسات الخصوصية الخاصة بها."],
+["5. أمن البيانات والاحتفاظ بها","تظل تفضيلات التطبيق المحفوظة محلياً على جهازك، ويمكن عادةً حذفها من خلال مسح بيانات التطبيق أو إلغاء تثبيته."],
+["6. خصوصية الأطفال","Usinage Pro تطبيق تقني خدمي وليس مصمماً خصيصاً للأطفال. ولا نجمع عن علم معلومات شخصية مباشرة من الأطفال."],
+["7. خيارات الخصوصية الخاصة بك","قد تتمتع، حسب موقعك، بحقوق وخيارات تتعلق بمعالجة معلوماتك الشخصية. وإذا ظهرت داخل التطبيق خيارات للموافقة أو الخصوصية، يمكنك استخدامها لإدارة اختياراتك."],
+["8. التغييرات على هذه السياسة","قد نقوم بتحديث سياسة الخصوصية هذه عند الحاجة. وسيتم نشر أي تغييرات على هذه الصفحة مع تحديث تاريخ المراجعة."],
+["9. التواصل","إذا كانت لديك أسئلة حول سياسة الخصوصية هذه، يُرجى التواصل مع مطوّر التطبيق عبر صفحة التوزيع الرسمية للتطبيق."]
+],
+footer:"© 2026 Usinage Pro. جميع الحقوق محفوظة."
+}
+};
+const policy = document.getElementById("policy");
+const selector = document.getElementById("language");
+function render(lang){
+ const data=policies[lang]||policies.en;
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ document.getElementById("title").textContent=data.title;
+ document.getElementById("language-label").textContent=data.language;
+ document.getElementById("updated").textContent=data.updated;
+ document.getElementById("footer").textContent=data.footer;
+ policy.replaceChildren();
+ const intro=document.createElement("p"); intro.textContent=data.intro; policy.appendChild(intro);
+ data.sections.forEach(([heading,body])=>{
+   const h=document.createElement("h2"); h.textContent=heading;
+   const p=document.createElement("p"); p.textContent=body;
+   policy.append(h,p);
+ });
+ document.title=data.title+" – Usinage Pro";
+}
+selector.addEventListener("change",e=>render(e.target.value));
+render("en");
+</script>
+</body>
+</html>
